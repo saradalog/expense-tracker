@@ -1,0 +1,54 @@
+{
+  "name": "支出家計簿",
+  "short_name": "家計簿",
+  "description": "支出管理に特化したシンプル家計簿PWA（Googleスプレッドシート連携）",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B1120",
+  "theme_color": "#0B1120",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "クイック手入力",
+      "short_name": "手入力",
+      "description": "支出をすぐに手入力する",
+      "url": "./?action=quick",
+      "icons": [
+        {
+          "src": "./icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "TSV一括取込",
+      "short_name": "一括取込",
+      "description": "AI出力のTSVを貼り付けて取り込む",
+      "url": "./?tab=import",
+      "icons": [
+        {
+          "src": "./icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ]
+}
